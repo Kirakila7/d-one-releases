@@ -1,8 +1,8 @@
-# D-one
+# D-one 与 D-one MAX · macOS 置顶桌面便签
 
-## D-one MAX 公开预览
+## D-one MAX · AI 任务便签公开预览
 
-把待办写在桌面便签上，选一位 AI 助手接单，交稿后直接从便签取回结果。右下角齿轮打开独立工作台，可查看进度、改派失败任务，也可先用离线演练体验整个过程。
+D-one MAX 是一款 macOS 置顶桌面便签。写下待办，选一位 AI 助手接单，完成后就能在同一张便签取回结果。点右下角齿轮打开工作台，可以查看进度、改派失败任务，也可以通过 MCP（模型上下文协议）连接外部助手。首次体验可选「离线演练」。
 
 [下载 v3.6.10 Universal DMG](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.6.10/D-one-Agent-v3.6.10-Universal.dmg) · [15 个版本和校验文件](https://github.com/Kirakila7/d-one-releases/releases/tag/max-v3.6.10) · [查看操作画廊](max/)
 
@@ -17,16 +17,16 @@
 <p align="center"><strong>一次只关注最重要的一件事。</strong></p>
 
 <p align="center">
-  <a href="https://github.com/acekira3-afk/d-one-releases/releases/download/v2.31/D-one.2nd.EDITION.ver2.31.dmg"><strong>⬇️ 下载 D-one 2nd EDITION ver2.31</strong></a>
+  <a href="https://github.com/Kirakila7/d-one-releases/releases/download/v2.31/D-one.2nd.EDITION.ver2.31.dmg"><strong>⬇️ 下载 D-one 2nd EDITION ver2.31</strong></a>
   ·
-  <a href="https://github.com/acekira3-afk/d-one-releases/issues/new/choose">提交反馈</a>
+  <a href="https://github.com/Kirakila7/d-one-releases/issues/new/choose">提交反馈</a>
 </p>
 
 D-one 是一款极简、始终置顶的 macOS 桌面优先级便签。把事项拖到最上方，它就成为当前优先级最高的任务；切换到单行模式后，桌面上只保留这一件事。
 
 > 当前为个人制作的非商业公开测试版。ver2.32 preview 的[可构建源码](source/ver2.32-preview/)已公开供查看和测试；代码暂未选定开源许可证，角色素材也不因此获得额外授权。
 
-**尝鲜预览：** [下载 ver2.32 preview DMG](https://github.com/acekira3-afk/d-one-releases/raw/refs/heads/main/downloads/D-one-2nd-EDITION-ver2.32-preview.dmg) · [查看源码](source/ver2.32-preview/) · [查看变更和校验值](RELEASE-NOTES-v2.32-preview.md)。本版新增每条主便签的独立子便签窗口、跟随分类的配色、角色桌面形象，以及实验性的模型对话。它与 v2.31 使用独立应用标识，便签数据不会自动同步；正式推荐下载仍是上方的 v2.31。
+**尝鲜预览：** [下载 ver2.32 preview DMG](https://github.com/Kirakila7/d-one-releases/raw/refs/heads/main/downloads/D-one-2nd-EDITION-ver2.32-preview.dmg) · [查看源码](source/ver2.32-preview/) · [查看变更和校验值](RELEASE-NOTES-v2.32-preview.md)。本版新增每条主便签的独立子便签窗口、跟随分类的配色、角色桌面形象，以及实验性的模型对话。它与 v2.31 使用独立应用标识，便签数据不会自动同步；正式推荐下载仍是上方的 v2.31。
 
 ## 8 秒看懂 D-one
 
@@ -55,13 +55,13 @@ D-one 是一款极简、始终置顶的 macOS 桌面优先级便签。把事项�
 | 项目 | 说明 |
 | --- | --- |
 | 当前版本 | D-one 2nd EDITION ver2.31 |
-| 下载 | [Universal DMG（直接下载）](https://github.com/acekira3-afk/d-one-releases/releases/download/v2.31/D-one.2nd.EDITION.ver2.31.dmg) |
+| 下载 | [Universal DMG（直接下载）](https://github.com/Kirakila7/d-one-releases/releases/download/v2.31/D-one.2nd.EDITION.ver2.31.dmg) |
 | 处理器 | Apple Silicon 与 Intel Mac |
 | 系统 | macOS 14 或更高版本 |
 | 签名状态 | 临时签名，尚未经过 Apple 公证 |
 | SHA-256 | `c342265c943f0be299851e617b915574129b09fa3fc3c96045c5a68a71c2fc41` |
 
-完整发布说明位于 [v2.31 Release 页面](https://github.com/acekira3-afk/d-one-releases/releases/tag/v2.31)。请只从本仓库下载测试包。
+完整发布说明位于 [v2.31 Release 页面](https://github.com/Kirakila7/d-one-releases/releases/tag/v2.31)。请只从本仓库下载测试包。
 
 ## 安装与首次打开
 
@@ -81,7 +81,7 @@ D-one 是一款极简、始终置顶的 macOS 桌面优先级便签。把事项�
 3. 哪个操作让你困惑或没有达到预期。
 4. 你是否愿意每天把它留在桌面上。
 
-可以使用 [错误反馈](https://github.com/acekira3-afk/d-one-releases/issues/new?template=bug-report.yml) 或 [功能建议](https://github.com/acekira3-afk/d-one-releases/issues/new?template=feature-request.yml)。如果“一次只做一件事”的设计对你有帮助，也欢迎点一个 Star，让更多人看到它。
+可以使用 [错误反馈](https://github.com/Kirakila7/d-one-releases/issues/new?template=bug-report.yml) 或 [功能建议](https://github.com/Kirakila7/d-one-releases/issues/new?template=feature-request.yml)。如果“一次只做一件事”的设计对你有帮助，也欢迎点一个 Star，让更多人看到它。
 
 ## 接下来
 
@@ -107,9 +107,17 @@ D-one 是一款极简、始终置顶的 macOS 桌面优先级便签。把事项�
 
 ## English
 
+### D-one MAX for Mac
+
+D-one MAX is an always-on-top sticky note and AI task manager for macOS. Write a task, assign it to an assistant, and read the result on the same note. The workbench lets you track progress, retry a task, or connect a compatible assistant through the Model Context Protocol (MCP).
+
+The v3.6.10 preview runs on Apple silicon and Intel Macs with macOS 14 or later. [Download the MAX preview](https://github.com/Kirakila7/d-one-releases/releases/tag/max-v3.6.10) · [See the workflow in screenshots](max/)
+
+### D-one 2nd Edition
+
 **D-one** is a minimal, always-on-top priority note for macOS. Drag a task to the top to make it the current priority, or switch to single-line mode to keep only that one task visible.
 
-- [Download the Universal DMG](https://github.com/acekira3-afk/d-one-releases/releases/download/v2.31/D-one.2nd.EDITION.ver2.31.dmg)
+- [Download the Universal DMG](https://github.com/Kirakila7/d-one-releases/releases/download/v2.31/D-one.2nd.EDITION.ver2.31.dmg)
 - Supports Apple Silicon and Intel Macs
 - Requires macOS 14 or later
 - Ad-hoc signed and not Apple-notarized; use Finder's right-click **Open** flow on first launch
