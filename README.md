@@ -1,5 +1,15 @@
 # D-one
 
+## D-one MAX 公开预览
+
+把待办写在桌面便签上，选一位 AI 助手接单，交稿后直接从便签取回结果。右下角齿轮打开独立工作台，可查看进度、改派失败任务，也可先用离线演练体验整个过程。
+
+[下载 v3.6.10 Universal DMG](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.6.10/D-one-Agent-v3.6.10-Universal.dmg) · [15 个版本和校验文件](https://github.com/Kirakila7/d-one-releases/releases/tag/max-v3.6.10) · [查看操作画廊](max/)
+
+适用于 macOS 14 及以上版本，兼容 Apple 芯片和 Intel。本批为本地签名的公开测试版，尚未经过 Apple 公证。
+
+## D-one 2nd EDITION
+
 <p align="center">
   <img src="assets/d-one-product-cover-1920x1080.png" width="960" alt="D-one 2nd EDITION ver2.31 产品展示">
 </p>

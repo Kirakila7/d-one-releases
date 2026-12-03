@@ -1,0 +1,137 @@
+# D-one Agent v3.6.10
+
+[下载 v3.6.10 本地签名 Universal DMG](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.6.10/D-one-Agent-v3.6.10-Universal.dmg)
+
+主便签底栏有四个入口。左下头像选择主题与显示方式，两块角色木牌用来写待办和开工，右下齿轮打开工作台。按 ⌥Space 可从其他应用呼出快投，回车记下，⌘↵ 立即执行。在工作台按 ⌘F 查便签，↑↓ 选择，回车打开。
+
+## 外部助手接单与分发
+
+| 版本 | 本版改进 | 安装包 |
+| --- | --- | --- |
+| v3.6.8 | 工作台显示本轮示例的编号、认领时间、写回时间和摘要。换发授权或新建一轮后，可从头验证连接。 | [Universal DMG](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.6.10/D-one-Agent-v3.6.8-Universal.dmg) |
+| v3.6.9 | 公证流程检查镜像内实际运行的应用。提交中断时，可用原包和 Apple 提交编号恢复核验。 | [Universal DMG](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.6.10/D-one-Agent-v3.6.9-Universal.dmg) |
+| v3.6.10 | Grok 的 MCP 入口支持带查询参数的请求，转发器可以分块发送 JSON。Muse 可以直接认领、回传结果摘要。 | [Universal DMG](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.6.10/D-one-Agent-v3.6.10-Universal.dmg) |
+
+这张图取自 v3.6.8 安装包。隔离示例通过本机 Muse REST 接口完成，工作台从回执读出「已核对示例清单」。点「新建示例」后，同一客户端可以再跑一遍。图中的 HTTPS 地址仅用于演示。
+
+![Muse 本轮示例的编号、认领和写回时间与结果摘要](gallery/v368-current-receipt.png)
+
+以上三个安装包均为本地签名版。Apple 公证和三个第三方账号的真实云端接单仍待验收。
+
+## 从派单到取回结果
+
+| 版本 | 在便签上能做什么 | 安装包 |
+| --- | --- | --- |
+| v3.6.5 | 选负责人时看预计执行工具，交稿后看当次实际来源。 | [Universal DMG](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.6.10/D-one-Agent-v3.6.5-Universal.dmg) |
+| v3.6.6 | 在失败项里改派、转为自己做，或核对已有回稿后打勾。历史子便签和文件随任务保留。 | [Universal DMG](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.6.10/D-one-Agent-v3.6.6-Universal.dmg) |
+| v3.6.7 | 复制最新一稿、保存 Markdown，从便签打开、定位或复制文件路径。 | [Universal DMG](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.6.10/D-one-Agent-v3.6.7-Universal.dmg) |
+
+下图分别取自对应版本的安装包。前两张使用固定示例。第三张显示一次真实改派留下的旧稿、返工意见与 Gemini 的新稿。点「复制产出」可直接取走最下方这次回复。
+
+![v3.6.5 快投时预览哈基米的执行工具](gallery/v365-quick-route.png)
+
+![v3.6.6 在失败便签上选择哈基米再重试](gallery/v366-change-owner.png)
+
+![v3.6.7 真实 Gemini 回稿与复制、保存入口](gallery/v367-take-result.png)
+
+系统保存窗口选定了示例目录，验收程序确认保存后，写出的 732 字节和最新回复逐字节一致。[打开这次导出的 Markdown](gallery/v367-gemini-example.md)
+
+## Mac 原生窗口
+
+以下两张 2× 截图由 WindowServer 实拍。原生验收使用 v3.6.10 的窗口代码、已安装应用的页面和示例便签。主便签和工作台都通过了深浅外观、聚焦与失焦时的红蓝背景像素对比。截图保留了 macOS 标题栏、系统按钮和纸片边缘。
+
+![带实底原生标题栏的主便签](gallery/v36-native-main.png)
+
+![独立的工作台与高级设置窗口](gallery/v36-native-workbench.png)
+
+## 日常操作
+
+以下十张操作示意图取自 v3.6.10 安装包内的页面，使用固定演示任务。工作台图里的 CLI 状态是示例数据。
+
+### 随手记一件事
+
+![快投的记下、立即执行和剪贴板入口](gallery/v36-07-quick.png)
+
+![主便签静置](gallery/v36-01-main-clean.png)
+
+移到任务上可单独执行，或从「···」隐藏、删除。点任务左侧头像可直接改派。
+
+[任务行悬停](gallery/v36-02-main-hover.png) · [上一版同一组便签](gallery/v33-01-main-clean.png)
+
+### 在工作台找回一项任务
+
+![工作台快捷工具和执行方式](gallery/v36-03-workbench.png)
+
+![通过子便签内容找到隐藏任务](gallery/v36-06-search.png)
+
+[查看高级设置](gallery/v36-05-advanced.png)
+
+### 先用一张示例连接外部助手
+
+选中客户端后，工作台会显示它需要的命令、接口说明或授权头。三款客户端使用各自的示例清单，「检查结果」显示认领与完成状态。图中 HTTPS 地址是演示地址。
+
+[Dots 安全隧道](gallery/v36-04-dots-muse-grok.png) · [Muse 自定义连接器](gallery/v36-09-muse.png) · [Grok Bot 远程 MCP](gallery/v36-10-grok.png)
+
+### 处理一次失败
+
+![子便签中的失败原因、执行记录和单项重试](gallery/v36-08-recovery.png)
+
+### v3.6.4 的哈基米回执
+
+这张示例便签请 Gemini 设计一个「关闭代跑」的验收用例。点纸片的执行键后，Antigravity 调用 Gemini 4 Neon High，完成时纸片自动打勾。下图用安装版打开这张示例保存的三条子便签，可以分别复制前置条件、测试步骤和预期结果。
+
+![Gemini 从原生纸片写回的三条子便签](gallery/v364-gemini-subnotes.png)
+
+## v3.5.0 历史画廊
+
+[原生主便签](gallery/v35-native-main.png) · [独立工作台](gallery/v35-native-workbench.png) · [Universal DMG](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.6.10/D-one-Agent-v3.5.0-Universal.dmg)
+
+## v3.4.0 历史画廊
+
+[主便签](gallery/v34-01-main-clean.png) · [工作台](gallery/v34-03-workbench.png) · [Universal DMG](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.6.10/D-one-Agent-v3.4.0-Universal.dmg)
+
+## v3.3.0 历史画廊
+
+[主便签](gallery/v33-01-main-clean.png) · [工作台](gallery/v33-03-workbench.png) · [接入卡](gallery/v33-04-dots-muse-grok.png) · [高级设置](gallery/v33-05-advanced.png) · [Universal DMG](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.6.10/D-one-Agent-v3.3.0-Universal.dmg)
+
+## v3.2.0 历史画廊
+
+点便签右下角的齿轮，或按 ⌘,，即可打开独立的「D-one 工作台与高级设置」。关掉工作台，桌面上就只剩主便签。
+
+### Mac 实拍
+
+下面两张图取自已安装的应用。主便签保留了两条任务上次执行时的 Claude CLI 登录错误。工作台列出这台 Mac 检测到的命令行工具。
+
+![主便签](gallery/mac-main.png)
+
+![独立工作台浮动窗口](gallery/mac-workbench.png)
+
+### 2× 演示图
+
+这五张图使用同一构建中的界面资源和固定演示数据拍摄，便于比较静置、悬停和三个标签页。
+
+**主便签静置**　两项示例任务完成后出现绿色勾选。
+
+![静置的主便签](gallery/v32-01-main-clean.png)
+
+**任务行悬停**　移入后可查看子便签、重新执行或管理这一行。
+
+![悬停时出现的行内操作](gallery/v32-02-main-hover.png)
+
+**工作台**　今日打工小票、快投、隐藏项和数据目录集中在上半区，下方显示本机工具。
+
+![工作台快捷入口](gallery/v32-03-workbench.png)
+
+**Dots · Muse · Grok**　每张卡都可以复制接入配置。认领会显示进行中，完成回写后主便签打勾。
+
+![三张接入卡与本机接口](gallery/v32-04-dots-muse-grok.png)
+
+**高级设置**　选择工作区与只读知识库，保存钥匙串 Key，设置并发数、音效与分单方式。
+
+![高级设置](gallery/v32-05-advanced.png)
+
+## 其他窗口
+
+以下四张沿用上一轮画廊中的截图。[桌面形象](gallery/03-mascot.png) · [子便签](gallery/04-subnote.png) · [全局快投条](gallery/05-quick.png) · [今日打工小票](gallery/06-receipt.png)
+
+本机构建面向 macOS 14 及以上，包含 arm64 和 x86_64。[Universal DMG 安装包](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.6.10/D-one-Agent-v3.2.0-Universal.dmg)
