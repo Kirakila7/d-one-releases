@@ -2,9 +2,9 @@
 
 ## D-one MAX · AI 任务便签公开预览
 
-D-one MAX 是一张 macOS 置顶桌面便签。在 Mac 菜单栏点正在工作或已连接的 AI，写任务、按回车，完成后点原单拿回答和文件。Dots、Muse 和 Grok Bot 支持定向派单；只有聊天入口时，也能复制任务、贴回回答。桌面角色可以跟随任务切换。
+D-one MAX 是一张 macOS 置顶桌面便签。在 Mac 菜单栏点正在工作或已连接的 AI，写任务、按回车，完成后点原单拿回答和文件。Dots、Muse 和 Grok Bot 支持定向派单；使用个人聊天时，可点菜单里的「待收回复」粘贴答案并完成原单。桌面角色可以跟随任务切换。
 
-[下载 v3.7.0 Universal DMG](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.7.0/D-one-Agent-v3.7.0-Universal.dmg) · [本版及 SHA-256 校验文件](https://github.com/Kirakila7/d-one-releases/releases/tag/max-v3.7.0) · [操作画廊](max/) · [以往 15 个预览版本](https://github.com/Kirakila7/d-one-releases/releases/tag/max-v3.6.10)
+[下载 v3.7.1 Universal DMG](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.7.1/D-one-Agent-v3.7.1-Universal.dmg) · [本版及 SHA-256 校验文件](https://github.com/Kirakila7/d-one-releases/releases/tag/max-v3.7.1) · [一页入门图解](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.7.1/D-one-MAX-3.7.1-quick-start-zh.pdf) · [操作画廊](max/) · [以往 15 个预览版本](https://github.com/Kirakila7/d-one-releases/releases/tag/max-v3.6.10)
 
 适用于 macOS 14 及以上版本，兼容 Apple 芯片和 Intel。本批为本地签名的公开测试版，尚未经过 Apple 公证。
 
@@ -111,7 +111,7 @@ D-one 是一款极简、始终置顶的 macOS 桌面优先级便签。把事项�
 
 D-one MAX is an always-on-top sticky note and AI task manager for macOS. Write a task, assign it to an assistant, and read the result on the same note. The workbench lets you track progress, retry a task, or connect a compatible assistant through the Model Context Protocol (MCP).
 
-The v3.7.0 preview runs on Apple silicon and Intel Macs with macOS 14 or later. [Download the MAX preview](https://github.com/Kirakila7/d-one-releases/releases/tag/max-v3.7.0) · [See the workflow in screenshots](max/)
+The v3.7.1 preview runs on Apple silicon and Intel Macs with macOS 14 or later. [Download the MAX preview](https://github.com/Kirakila7/d-one-releases/releases/tag/max-v3.7.1) · [See the workflow in screenshots](max/)
 
 ### D-one 2nd Edition
 
