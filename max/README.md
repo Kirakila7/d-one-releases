@@ -1,6 +1,18 @@
-# D-one Agent v3.8.3
+# D-one Agent v3.8.4
 
-[下载 v3.8.3 本地签名 Universal DMG](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.3/D-one-Agent-v3.8.3-Universal.dmg) · [一页图解 · 从菜单栏派一张采访便签](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.3/D-one-MAX-3.8.3-quick-start-zh.pdf)
+[下载 v3.8.4 本地签名 Universal DMG](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.4/D-one-Agent-v3.8.4-Universal.dmg) · [一页图解 · 在桌面角色旁派一张单](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.4/D-one-MAX-3.8.4-quick-start-zh.pdf)
+
+## 让桌面角色接单和交稿
+
+点 Mac 菜单栏 D-one →「桌面角色」，鼠标移到她身上，点「＋ 派一单」。派单窗会靠着角色打开，已经选好收件人。交稿后，直接点她脚边的「1 份新结果 ›」。有多份新结果时，先打开最新一份，其他回答留着等你读。
+
+![发行版内置四位 Q 版角色的待机姿势，依次是克劳德、哈基米、白龙娘和大肥鱼](gallery/v384-characters.png)
+
+下图是安装包界面用一张示例便签渲染的交稿画面。任务原本写给 Gemini，由 Dots 接手。选择「跟随任务」时，白龙娘会随实际接单者出现；这时再点「＋ 派一单」，收件人也是 Dots。
+
+<img src="gallery/v384-character-delivery.png" width="260" alt="白龙娘举起交稿信封，脚边可派一单或打开一份新结果">
+
+四位角色各有待机、工作、交稿三个姿势。装了个人动作包会优先使用个人形象。右键角色选「形象 → 内置 Q 版」即可使用上图的画风，也可以调大小或固定人物。
 
 ## 在菜单栏点名字派单
 
@@ -42,11 +54,7 @@
 
 ![同一原生标题栏在红蓝背景上的实拍对照](gallery/v371-titlebar.png)
 
-右键桌面角色，可以选固定人物或让她跟随工作。图中是发行版自带的全身立绘。个人桌面还支持待机、工作、完成三段动画。
-
-本机动作参考了 [DSH-Pet 的大肥鱼](https://github.com/PC2005-cloud/dsh-pet) 和 [fywdy 的同人角色](https://github.com/fywdy/chatgpt-chibi-pets)。公开安装包使用 D-one 自制立绘。
-
-![发行版克劳德桌面角色](gallery/v370-pet-default.png)
+本机个人动作包的素材来源见 [DSH-Pet 的大肥鱼](https://github.com/PC2005-cloud/dsh-pet) 和 [fywdy 的角色包](https://github.com/fywdy/chatgpt-chibi-pets)。公开安装包使用 D-one 本版创作的四套立绘。
 
 ## 外部助手接单与分发
 
