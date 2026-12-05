@@ -1,6 +1,16 @@
-# D-one Agent v3.8.2
+# D-one Agent v3.8.3
 
-[下载 v3.8.2 本地签名 Universal DMG](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.2/D-one-Agent-v3.8.2-Universal.dmg) · [一页图解 · 派给 Muse，把聊天回答收回原单](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.2/D-one-MAX-3.8.2-quick-start-zh.pdf)
+[下载 v3.8.3 本地签名 Universal DMG](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.3/D-one-Agent-v3.8.3-Universal.dmg) · [一页图解 · 从菜单栏派一张采访便签](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.3/D-one-MAX-3.8.3-quick-start-zh.pdf)
+
+## 在菜单栏点名字派单
+
+点 Mac 菜单栏的 D-one，在「派给 AI」里选名字。下面的图例使用示例任务和本版原生菜单项。Gemini 正在工作，Dots 刚联系过 D-one，Codex 已在本机登录。要通过自己的对话派单，就点写着「个人聊天」的 Muse 或 Grok Bot。
+
+![派给 AI 名单图例，名字旁显示工作、连接、本机登录或个人聊天状态](gallery/v383-menu.png)
+
+例如点 Muse，菜单下方会打开已经选好 Muse 的派单窗。写下采访问题，点「复制并打开」，在自己的对话里粘贴、发送。直接点已连接的 Dots 也能从这里派单，等它交回后读「新完成」即可。派单窗有实底原生标题栏，可以点红色按钮收起。下图是这扇窗口的离屏渲染。
+
+![Muse 派单窗，有原生标题栏、采访任务和复制并打开按钮](gallery/v383-dispatch.png)
 
 ## 在聊天里收下回答
 
@@ -10,16 +20,6 @@
 
 只有一张待收便签时，确认窗直接显示名字。有多张时，选中原单后才能收下。假如便签在确认期间被改派或重新命名，原文会留在确认窗里，等你重新选择。收下后，从「最近完成」可以再取这份回答。
 
-## 从菜单栏直接派给聊天里的 AI
-
-点「用聊天派单」里的 Muse，写一句任务，按「复制并打开」。在 Muse 里把任务粘进选定的对话并发送。Dots 打开 ChatGPT 的 Dots 页面，Grok Bot 打开本机应用。要自己编辑回答，从同一菜单的「待收回复」点原单即可，换行和缩进会一起保存。
-
-![菜单栏中可以直接选择 Muse、Dots 和 Grok Bot](gallery/v381-chat-menu.png)
-
-![已选好 Muse 的派单框及复制并打开按钮](gallery/v381-chat-quick.png)
-
-已经接入、近两分钟在线的 AI 可直接认领。它暂时离线时，派单框提供「改为等认领」，可以让它上线后再做。以上截图使用独立的示例任务。
-
 ## 完成后，菜单栏会提醒你
 
 例如你派了两张单，一张要三个采访问题，一张要周末书单。两份都交回时，菜单栏显示「新2」。在「新完成」点采访那张，第一屏就是三个问题。此时菜单栏显示「新1」，书单会等你有空再读。以下画面使用示例任务和示例回答。
@@ -28,15 +28,9 @@
 | --- | --- |
 | ![新完成分组里的采访任务和周末书单](gallery/v380-inbox.png) | ![最新的三个采访问题，可复制结果或存为 Markdown](gallery/v380-result.png) |
 
-点「便签记录」可看旧稿和返工意见。菜单栏分别列出正在工作的工具、近两分钟联系过的外部 AI 和本机已登录的工具。点名字就能派下一单。
-
-![原生菜单的隔离示例，Gemini 在工作，Dots 最近有连接，Codex 已在本机登录](gallery/v370-menu.png)
+看过的结果收在「最近完成」，最新五张可以直接点开。如果记不住标题，点「查找全部已完成…」，输入回答里的一句话或交付文件的名字。点开原单后，「便签记录」里还能看旧稿和返工意见。
 
 ![macOS 原生便签，底部中央是派单入口](gallery/v370-paper.png)
-
-选 Dots 后，快投框已经填好了负责人。以下画面使用隔离示例便签。
-
-![为 Dots 写一张采访任务](gallery/v370-quick.png)
 
 拿到聊天回答后，在「待收回复」下点对应的名字和任务标题。直接粘贴，按 ⌘↵ 收下。结果会出现在「最近完成」里，未交的草稿会留在本机。
 

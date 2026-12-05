@@ -2,9 +2,9 @@
 
 ## D-one MAX · AI 任务便签公开预览
 
-D-one MAX 是一张 macOS 置顶任务便签。在 Mac 菜单栏点一个已连接的 AI，写下任务。它交回结果时，点「新完成」读回答或取文件。平时用 Muse、Dots 或 Grok Bot 聊天，也可以点菜单里的名字派单。要把聊天回答收回原单，在支持 Mac「服务」的应用里选中回答，点「收为 D-one 回复」。只有复制按钮时，复制后点菜单栏的「收剪贴板回复…」。确认窗会显示原文和便签名。
+D-one MAX 是一张 macOS 置顶任务便签。在 Mac 菜单栏的「派给 AI」点名字，输入任务，继续做自己的事。名字旁会显示谁在工作、谁已连接。AI 交回回答或文件时，点「新完成」就能取走。平时只用 Muse、Dots 或 Grok Bot 聊天，也可以从同一张名单里点「个人聊天」的名字，粘贴发送，再把回答收回原单。读过的单在「最近完成」，还能按回答或文件名找回来。
 
-[下载 v3.8.2 Universal DMG](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.2/D-one-Agent-v3.8.2-Universal.dmg) · [本版及 SHA-256 校验文件](https://github.com/Kirakila7/d-one-releases/releases/tag/max-v3.8.2) · [一页入门图解](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.2/D-one-MAX-3.8.2-quick-start-zh.pdf) · [操作画廊](max/) · [以往 15 个预览版本](https://github.com/Kirakila7/d-one-releases/releases/tag/max-v3.6.10)
+[下载 v3.8.3 Universal DMG](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.3/D-one-Agent-v3.8.3-Universal.dmg) · [本版及 SHA-256 校验文件](https://github.com/Kirakila7/d-one-releases/releases/tag/max-v3.8.3) · [一页入门图解](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.3/D-one-MAX-3.8.3-quick-start-zh.pdf) · [操作画廊](max/) · [以往 15 个预览版本](https://github.com/Kirakila7/d-one-releases/releases/tag/max-v3.6.10)
 
 适用于 macOS 14 及以上版本，兼容 Apple 芯片和 Intel。本批为本地签名的公开测试版，尚未经过 Apple 公证。
 
@@ -109,9 +109,9 @@ D-one 是一款极简、始终置顶的 macOS 桌面优先级便签。把事项�
 
 ### D-one MAX for Mac
 
-D-one MAX is an always-on-top task note for macOS. Pick a connected assistant in the menu bar and give it a task. Open its result when it arrives. If you use Muse, Dots or Grok Bot in a personal chat, you can also send it a note. To save the answer, select its text in an app that supports macOS Services, or copy it and use the D-one menu. Check the note and the full reply, then confirm.
+D-one MAX is an always-on-top task note for macOS. Pick an assistant by name in the Mac menu bar, write your task, and get back to work. The list shows who is working and who has connected recently. Open a new result to get its answer and files. If you use Muse, Dots or Grok Bot in a personal chat, pick its name from the same list, paste and send the task, then save the reply to the original note. Previously read results are searchable by answer text and filename.
 
-The v3.8.2 preview runs on Apple silicon and Intel Macs with macOS 14 or later. [Download the MAX preview](https://github.com/Kirakila7/d-one-releases/releases/tag/max-v3.8.2) · [See the workflow in screenshots](max/)
+The v3.8.3 preview runs on Apple silicon and Intel Macs with macOS 14 or later. [Download the MAX preview](https://github.com/Kirakila7/d-one-releases/releases/tag/max-v3.8.3) · [See the workflow in screenshots](max/)
 
 ### D-one 2nd Edition
 
