@@ -1,6 +1,18 @@
-# D-one Agent v3.8.6
+# D-one Agent v3.8.7
 
-[下载 v3.8.6 本地签名 Universal DMG](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.6/D-one-Agent-v3.8.6-Universal.dmg) · [一页图解 · Dots 掉线以后，这张单怎么接着做](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.6/D-one-MAX-3.8.6-quick-start-zh.pdf)
+[下载 v3.8.7 本地签名 Universal DMG](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.7/D-one-Agent-v3.8.7-Universal.dmg) · [一页图解 · 选中文字，拖给桌面 AI](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.7/D-one-MAX-3.8.7-quick-start-zh.pdf)
+
+## 选中文字，拖给桌面 AI
+
+采访要求已经写在文档里了。选中那几段，拖到空闲的桌面角色身上，看到「松开，派给 Muse」再松手。也可以在支持 macOS「服务」的应用里点「用 D-one 派单」。
+
+<img src="gallery/v387-character-order.png" width="220" alt="选中的任务文字拖到桌面角色身上，提示松开派给 Muse">
+
+派单窗会带上全文。看一眼收件人，想加要求可以按 Shift + 回车换行。已连接的 AI 按回车就能派出。个人 Muse 聊天点「复制并打开」，在对话里粘贴发送。长任务可以在编辑框内滚动；正在写草稿时又递来一张，下一张会在当前这张处理完后打开。
+
+<img src="gallery/v387-selection-window.png" width="488" alt="带原生标题栏的派单窗，Muse 已选好，输入框保留分段的采访要求">
+
+已有个人聊天在等回复时，把回答拖到角色身上，把新任务拖到脚边的「＋ 派一单」。也可以把新任务拖到纸片的「＋ 派单」按钮。这些图用示例任务离屏渲染，角色使用安装包内置形象。
 
 ## Dots 掉线以后，接着做同一张单
 
