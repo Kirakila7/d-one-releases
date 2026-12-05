@@ -1,6 +1,16 @@
-# D-one Agent v3.8.0
+# D-one Agent v3.8.1
 
-[下载 v3.8.0 本地签名 Universal DMG](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.0/D-one-Agent-v3.8.0-Universal.dmg) · [一页图解 · 派出任务，收下回答](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.0/D-one-MAX-3.8.0-quick-start-zh.pdf)
+[下载 v3.8.1 本地签名 Universal DMG](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.1/D-one-Agent-v3.8.1-Universal.dmg) · [一页图解 · 从菜单栏派给 Muse 或 Dots](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.1/D-one-MAX-3.8.1-quick-start-zh.pdf)
+
+## 从菜单栏直接派给聊天里的 AI
+
+点「用聊天派单」里的 Muse，写一句任务，按「复制并打开」。在 Muse 里把任务粘进选定的对话并发送。Dots 打开 ChatGPT 的 Dots 页面，Grok Bot 打开本机应用。手工回复从同一菜单的「待收回复」收下，换行和缩进会一起保存。
+
+![菜单栏中可以直接选择 Muse、Dots 和 Grok Bot](gallery/v381-chat-menu.png)
+
+![已选好 Muse 的派单框及复制并打开按钮](gallery/v381-chat-quick.png)
+
+已经接入、近两分钟在线的 AI 可直接认领。它暂时离线时，派单框提供「改为等认领」，可以让它上线后再做。以上截图使用独立的示例任务。
 
 ## 完成后，菜单栏会提醒你
 
@@ -20,7 +30,7 @@
 
 ![为 Dots 写一张采访任务](gallery/v370-quick.png)
 
-平时只用 Muse、Dots 或 Grok Bot 聊天时，选中它，按「复制派单」，把任务粘进自己的对话。拿到回答后点 Mac 菜单栏的 D-one，在「待收回复」下点它的名字和任务标题。直接粘贴，按 ⌘↵ 收下。结果会出现在「最近完成」里，未交的草稿会留在本机。
+拿到聊天回答后，在「待收回复」下点对应的名字和任务标题。直接粘贴，按 ⌘↵ 收下。结果会出现在「最近完成」里，未交的草稿会留在本机。
 
 | 从菜单栏选原单 | 粘贴并收下回答 |
 | --- | --- |
