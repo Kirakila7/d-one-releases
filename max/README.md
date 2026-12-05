@@ -1,6 +1,18 @@
-# D-one Agent v3.8.5
+# D-one Agent v3.8.6
 
-[下载 v3.8.5 本地签名 Universal DMG](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.5/D-one-Agent-v3.8.5-Universal.dmg) · [一页图解 · 把 Muse 的回答拖回原单](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.5/D-one-MAX-3.8.5-quick-start-zh.pdf)
+[下载 v3.8.6 本地签名 Universal DMG](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.6/D-one-Agent-v3.8.6-Universal.dmg) · [一页图解 · Dots 掉线以后，这张单怎么接着做](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.6/D-one-MAX-3.8.6-quick-start-zh.pdf)
+
+## Dots 掉线以后，接着做同一张单
+
+把「给我三个采访开场问题」派给已连接的 Dots。如果它在认领前掉线，原单会显示「等 Dots 上线」。想现在做，点便签上的「改用聊天」，或者点 Mac 菜单栏 D-one →「改用聊天」下面的任务名。
+
+<img src="gallery/v386-offline-order.png" width="308" alt="Dots 还没认领便签，右边有改用聊天按钮">
+
+任务和你补充的文字都已复制，到 Dots 里粘贴并发送。有回答后，拖回这张便签，或点「收回复」粘贴，再点「收下并完成」。如果 Dots 已经认领，它会继续做，交稿后从「新完成」打开。Muse 和 Grok Bot 也支持同样的操作。
+
+<img src="gallery/v386-chat-order.png" width="308" alt="同一张便签已改为等 Dots 的聊天回复，右边可以收回复">
+
+两张图使用同一张示例便签，由安装版页面离屏渲染。
 
 ## 把 Muse 的回答拖回原单
 
