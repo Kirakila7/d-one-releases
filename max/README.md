@@ -1,6 +1,18 @@
-# D-one Agent v3.8.7
+# D-one Agent v3.8.8
 
-[下载 v3.8.7 本地签名 Universal DMG](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.7/D-one-Agent-v3.8.7-Universal.dmg) · [一页图解 · 选中文字，拖给桌面 AI](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.7/D-one-MAX-3.8.7-quick-start-zh.pdf)
+[下载 v3.8.8 本地签名 Universal DMG](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.8/D-one-Agent-v3.8.8-Universal.dmg) · [一页图解 · 一次收完 Dots 和 Muse 的回答](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.8/D-one-MAX-3.8.8-quick-start-zh.pdf)
+
+## 两张都叫「游戏采访」，先读哪一张
+
+请 Dots 想一个关于玩法的问题，再请 Muse 想一个关于音乐的问题。两张便签都叫「游戏采访」。回稿后点 Mac 菜单栏 D-one，在「新完成」里就能看到交稿人和各自回答的开头。选 Dots 的那行，会读到这份玩法提问。
+
+<img src="gallery/v388-dots-result.png" width="306" alt="游戏采访结果窗，Dots 回复了玩法问题，左下角有下一份">
+
+点左下角「下一份」，同一位置就能看到 Muse 的音乐问题。想把它带回采访稿，点「复制结果」。短稿的纸片按正文收紧，长稿可滚动阅读，底部仍能复制或保存。
+
+<img src="gallery/v388-muse-result.png" width="306" alt="同一标题的 Muse 回复，正文是关于游戏音乐的问题和追问">
+
+这两张图取自安装版的原生窗口，通过隔离示例离屏渲染。个人聊天在「复制并打开」后仍需在对话里粘贴发送，回稿可拖回原便签收下。
 
 ## 选中文字，拖给桌面 AI
 

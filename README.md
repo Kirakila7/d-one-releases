@@ -2,11 +2,11 @@
 
 ## D-one MAX · AI 任务便签公开预览
 
-D-one MAX 是一张 macOS 置顶 AI 任务便签。选中文档里的要求，拖给桌面角色，确认收件人就能派单。Mac 菜单栏可查看工作中和已连接的 AI，交稿时从「新完成」取答案。平时用 Muse、Dots 或 Grok Bot 聊天，也可以复制派单，在自己的对话中粘贴发送，把回答拖回原便签。
+D-one MAX 是一张 macOS 置顶 AI 任务便签。选中文档里的要求，拖给桌面角色，就能确认派单。Mac 菜单栏显示工作中和已连接的 AI。多人同时交稿时，在「新完成」按交稿人和回答开头挑一份，点「下一份」接着读。平时用 Muse、Dots 或 Grok Bot 的个人聊天，也可以复制派单，把回答拖回原便签。
 
 ![D-one MAX 内置四位桌面角色](max/gallery/v384-characters.png)
 
-[下载 v3.8.7 Universal DMG](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.7/D-one-Agent-v3.8.7-Universal.dmg) · [本版及 SHA-256 校验文件](https://github.com/Kirakila7/d-one-releases/releases/tag/max-v3.8.7) · [一页入门图解](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.7/D-one-MAX-3.8.7-quick-start-zh.pdf) · [操作画廊](max/) · [以往 15 个预览版本](https://github.com/Kirakila7/d-one-releases/releases/tag/max-v3.6.10)
+[下载 v3.8.8 Universal DMG](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.8/D-one-Agent-v3.8.8-Universal.dmg) · [本版及 SHA-256 校验文件](https://github.com/Kirakila7/d-one-releases/releases/tag/max-v3.8.8) · [一页入门图解](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.8/D-one-MAX-3.8.8-quick-start-zh.pdf) · [操作画廊](max/) · [以往 15 个预览版本](https://github.com/Kirakila7/d-one-releases/releases/tag/max-v3.6.10)
 
 适用于 macOS 14 及以上版本，兼容 Apple 芯片和 Intel。本批为本地签名的公开测试版，尚未经过 Apple 公证。
 
@@ -111,9 +111,9 @@ D-one 是一款极简、始终置顶的 macOS 桌面优先级便签。把事项�
 
 ### D-one MAX for Mac
 
-D-one MAX is an always-on-top AI task note for macOS. Select a brief in your document, drop it on your desktop companion, and confirm the recipient. The menu bar shows working and connected assistants and opens their completed results. For personal Muse, Dots or Grok Bot chats, paste and send the brief, then drag the answer back to the original note.
+D-one MAX is an always-on-top AI task note for macOS. Drag a selected brief to your desktop companion to dispatch it. The menu bar shows working and connected assistants. When several replies arrive, choose one by sender and opening line, then read the next in place. You can also send a brief to a personal Muse, Dots or Grok Bot chat and drag the answer back to the original note.
 
-The v3.8.7 preview runs on Apple silicon and Intel Macs with macOS 14 or later. [Download the MAX preview](https://github.com/Kirakila7/d-one-releases/releases/tag/max-v3.8.7) · [See the workflow in screenshots](max/)
+The v3.8.8 preview runs on Apple silicon and Intel Macs with macOS 14 or later. [Download the MAX preview](https://github.com/Kirakila7/d-one-releases/releases/tag/max-v3.8.8) · [See the workflow in screenshots](max/)
 
 ### D-one 2nd Edition
 
