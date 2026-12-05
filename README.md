@@ -2,11 +2,11 @@
 
 ## D-one MAX · AI 任务便签公开预览
 
-D-one MAX 是一张 macOS 置顶 AI 任务便签。从菜单栏点已连接的 Dots，写下任务，按回车。顶栏会从「Dots 在线」变成「Dots 工作中」，交稿时显示「新1」。点「新完成」就能取走答案。你也可以把任务拖给桌面角色，或在个人 Muse、Dots、Grok Bot 聊天里发送，再把回答拖回原便签。
+D-one MAX 是一张 macOS 置顶 AI 任务便签。在菜单栏选 Muse、Dots 或 Grok Bot，把任务发到自己的聊天。复制回答后，点原单并按回车即可收好。同名便签会列出各自的要求。已接入的 AI 能自动认领和交稿，菜单栏会显示谁在线、谁正在工作。也可以把任务拖给桌面上的 AI 娘。
 
 ![D-one MAX 内置四位桌面角色](max/gallery/v384-characters.png)
 
-[下载 v3.8.9 Universal DMG](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.9/D-one-Agent-v3.8.9-Universal.dmg) · [本版及 SHA-256 校验文件](https://github.com/Kirakila7/d-one-releases/releases/tag/max-v3.8.9) · [一页入门图解](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.9/D-one-MAX-3.8.9-quick-start-zh.pdf) · [操作画廊](max/) · [以往 15 个预览版本](https://github.com/Kirakila7/d-one-releases/releases/tag/max-v3.6.10)
+[下载 v3.8.10 Universal DMG](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.10/D-one-Agent-v3.8.10-Universal.dmg) · [本版及 SHA-256 校验文件](https://github.com/Kirakila7/d-one-releases/releases/tag/max-v3.8.10) · [一页入门图解](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.10/D-one-MAX-3.8.10-quick-start-zh.pdf) · [操作画廊](max/) · [以往 15 个预览版本](https://github.com/Kirakila7/d-one-releases/releases/tag/max-v3.6.10)
 
 适用于 macOS 14 及以上版本，兼容 Apple 芯片和 Intel。本批为本地签名的公开测试版，尚未经过 Apple 公证。
 
@@ -111,9 +111,9 @@ D-one 是一款极简、始终置顶的 macOS 桌面优先级便签。把事项�
 
 ### D-one MAX for Mac
 
-D-one MAX is an always-on-top AI task note for macOS. Choose a connected assistant in the menu bar and type a brief. The menu bar shows when the assistant takes the order and when its answer is ready. Local assistants appear by the names they used to claim their notes. You can also drag a brief to your desktop companion or use a personal Muse, Dots or Grok Bot chat.
+D-one MAX is an always-on-top AI task note for macOS. Send a brief to your personal Muse, Dots or Grok Bot chat, copy its answer, then choose the original order in the menu bar and press Return. Matching titles show details from each brief. Connected assistants can claim orders and deliver results automatically. Their status appears in the Mac menu bar, and the desktop companion also accepts tasks.
 
-The v3.8.9 preview runs on Apple silicon and Intel Macs with macOS 14 or later. [Download the MAX preview](https://github.com/Kirakila7/d-one-releases/releases/tag/max-v3.8.9) · [See the workflow in screenshots](max/)
+The v3.8.10 preview runs on Apple silicon and Intel Macs with macOS 14 or later. [Download the MAX preview](https://github.com/Kirakila7/d-one-releases/releases/tag/max-v3.8.10) · [See the workflow in screenshots](max/)
 
 ### D-one 2nd Edition
 

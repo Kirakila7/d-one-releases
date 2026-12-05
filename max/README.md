@@ -1,6 +1,26 @@
-# D-one Agent v3.8.9
+# D-one Agent v3.8.10
 
-[下载 v3.8.9 本地签名 Universal DMG](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.9/D-one-Agent-v3.8.9-Universal.dmg) · [一页图解 · 从菜单栏派一单给 Dots](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.9/D-one-MAX-3.8.9-quick-start-zh.pdf)
+[下载 v3.8.10 本地签名 Universal DMG](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.10/D-one-Agent-v3.8.10-Universal.dmg) · [一页图解 · 把 Muse 和 Dots 的回答收回原单](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.10/D-one-MAX-3.8.10-quick-start-zh.pdf)
+
+## 在个人聊天派单，从菜单栏收回答
+
+打开 Mac 菜单栏里的 D-one，在「派给 AI」选 Muse 或 Dots 的「个人聊天」。写「游戏采访」，换行写「音乐设计」。点「复制并打开」，到自己的对话里粘贴发送。
+
+拿到回答后复制，回菜单里的「收剪贴板回复」选原单。即使有两张「Muse · 游戏采访」，也能按旁边的「音乐设计」和「玩法原型」认出来。确认窗显示刚复制的全文，按回车或点「收下并完成」，回答就进了那张便签。
+
+<img src="gallery/v3810-muse-receipt.png" width="400" alt="同名的两张 Muse 采访单中已选定音乐设计，收件窗显示这次回答">
+
+Dots 也走同样的收件流程。在菜单点「Dots · 游戏采访」，确认后就能在「最近完成」找到这份答案。图中使用三张同名示例单，两个窗口均由 macOS 原生控件离屏渲染。
+
+<img src="gallery/v3810-dots-receipt.png" width="400" alt="Dots 的采访回复已放在原单的确认窗，回车即可完成">
+
+## 实底标题栏
+
+同一张便签放在红色、蓝色两个背景上，标题栏内侧仍是白色。下面两张是 macOS 窗口截图，保留周边底色便于对照。
+
+<p><img src="gallery/v3810-titlebar-red.png" width="300" alt="红底上的白色主便签标题栏"> <img src="gallery/v3810-titlebar-blue.png" width="300" alt="蓝底上的同一条白色标题栏"></p>
+
+主便签与独立工作台均已在浅色、深色以及窗口聚焦和失焦时比对标题栏像素。[主便签实拍](gallery/v3810-native-paper.png) · [工作台实拍](gallery/v3810-native-workbench.png)
 
 ## 从菜单栏派一单给 Dots
 
@@ -87,7 +107,7 @@
 
 ## 在聊天里收下回答
 
-选中回答，在支持 macOS「服务」的应用里选「收为 D-one 回复」。也可以先复制回答，再从 Mac 菜单栏点「收剪贴板回复…」。下面是新版原生确认窗的控件渲染，文字为采访示例。
+选中回答，在支持 macOS「服务」的应用里选「收为 D-one 回复」。也可以先复制回答，再从 Mac 菜单栏的「收剪贴板回复」点原单。下图记录了早期确认窗里的采访示例。
 
 ![原生确认窗显示 Muse 的采访便签和三个问题，底部可取消或收下并完成](gallery/v382-receive.png)
 
@@ -105,7 +125,7 @@
 
 ![macOS 原生便签，底部中央是派单入口](gallery/v370-paper.png)
 
-拿到聊天回答后，在「待收回复」下点对应的名字和任务标题。直接粘贴，按 ⌘↵ 收下。结果会出现在「最近完成」里，未交的草稿会留在本机。
+需要边贴边改时，从主便签点原单的「收回复」，粘贴后按 ⌘↵ 收下。结果会出现在「最近完成」里，未交的草稿会留在本机。下图保留了早期菜单和编辑框的样子。
 
 | 从菜单栏选原单 | 粘贴并收下回答 |
 | --- | --- |
