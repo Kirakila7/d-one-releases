@@ -1,8 +1,24 @@
-# D-one Agent v3.6.10
+# D-one Agent v3.7.0
 
-[下载 v3.6.10 本地签名 Universal DMG](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.6.10/D-one-Agent-v3.6.10-Universal.dmg)
+[下载 v3.7.0 本地签名 Universal DMG](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.7.0/D-one-Agent-v3.7.0-Universal.dmg)
 
-主便签底栏有四个入口。左下头像选择主题与显示方式，两块角色木牌用来写待办和开工，右下齿轮打开工作台。按 ⌥Space 可从其他应用呼出快投，回车记下，⌘↵ 立即执行。在工作台按 ⌘F 查便签，↑↓ 选择，回车打开。
+菜单栏点一个 AI，写一句任务，回车派单。正在工作的执行工具和最近连过的外部 AI 分组显示。完成后点「最近完成」里的原单，取回回答或文件。
+
+![原生菜单的隔离示例，Gemini 在工作，Dots 最近有连接，Codex 已在本机登录](gallery/v370-menu.png)
+
+![macOS 原生便签，底部中央是派单入口](gallery/v370-paper.png)
+
+选 Dots 后，快投框已经填好了负责人。以下画面使用隔离示例便签。
+
+![为 Dots 写一张采访任务](gallery/v370-quick.png)
+
+没有接入服务时，选 Muse 或 Dots 再按「复制派单」，可以把任务粘进自己常用的对话。拿到回答，点原便签的「收回复」并保存。个人聊天派单独立保管，即使之后接通服务也由你手动收件。
+
+右键桌面角色，可以选固定人物或让她跟随工作。图中是发行版自带的全身立绘。个人桌面还支持待机、工作、完成三段动画。
+
+本机动作参考了 [DSH-Pet 的大肥鱼](https://github.com/PC2005-cloud/dsh-pet) 和 [fywdy 的同人角色](https://github.com/fywdy/chatgpt-chibi-pets)。公开安装包使用 D-one 自制立绘。
+
+![发行版克劳德桌面角色](gallery/v370-pet-default.png)
 
 ## 外部助手接单与分发
 
