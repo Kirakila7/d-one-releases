@@ -1,10 +1,16 @@
-# D-one Agent v3.7.1
+# D-one Agent v3.8.0
 
-[下载 v3.7.1 本地签名 Universal DMG](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.7.1/D-one-Agent-v3.7.1-Universal.dmg)
+[下载 v3.8.0 本地签名 Universal DMG](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.0/D-one-Agent-v3.8.0-Universal.dmg) · [一页图解 · 派出任务，收下回答](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.0/D-one-MAX-3.8.0-quick-start-zh.pdf)
 
-[一页图解 · 用 Muse 跑完第一张单](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.7.1/D-one-MAX-3.7.1-quick-start-zh.pdf)
+## 完成后，菜单栏会提醒你
 
-菜单栏点一个 AI，写一句任务，回车派单。正在工作的执行工具和最近连过的外部 AI 分组显示。完成后点「最近完成」里的原单，取回回答或文件。
+例如你派了两张单，一张要三个采访问题，一张要周末书单。两份都交回时，菜单栏显示「新2」。在「新完成」点采访那张，第一屏就是三个问题。此时菜单栏显示「新1」，书单会等你有空再读。以下画面使用示例任务和示例回答。
+
+| 从菜单栏选一张新单 | 打开后直接读回答 |
+| --- | --- |
+| ![新完成分组里的采访任务和周末书单](gallery/v380-inbox.png) | ![最新的三个采访问题，可复制结果或存为 Markdown](gallery/v380-result.png) |
+
+点「便签记录」可看旧稿和返工意见。菜单栏分别列出正在工作的工具、近两分钟联系过的外部 AI 和本机已登录的工具。点名字就能派下一单。
 
 ![原生菜单的隔离示例，Gemini 在工作，Dots 最近有连接，Codex 已在本机登录](gallery/v370-menu.png)
 
