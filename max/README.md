@@ -1,6 +1,19 @@
-# D-one Agent v3.8.4
+# D-one Agent v3.8.5
 
-[下载 v3.8.4 本地签名 Universal DMG](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.4/D-one-Agent-v3.8.4-Universal.dmg) · [一页图解 · 在桌面角色旁派一张单](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.4/D-one-MAX-3.8.4-quick-start-zh.pdf)
+[下载 v3.8.5 本地签名 Universal DMG](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.5/D-one-Agent-v3.8.5-Universal.dmg) · [一页图解 · 把 Muse 的回答拖回原单](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.5/D-one-MAX-3.8.5-quick-start-zh.pdf)
+
+## 把 Muse 的回答拖回原单
+
+第一次打开 D-one，桌上是一张空纸。点「＋ 派第一单」可以自己选收件人。习惯用个人聊天时，也可以点 Mac 菜单栏 D-one → Muse，写「给我三个采访开场问题」，点「复制并打开」，到聊天里粘贴发送。
+
+<img src="gallery/v385-first-order.png" width="308" alt="第一次打开的空便签，中间是派第一单按钮">
+
+收到回答，选中文字拖到桌面角色，看到「松开，预览聊天回复」再松手。只有一张待收的便签时，确认窗会带上任务名。核对后点「收下并完成」。同时有几张时，也可以直接把回答拖到对应的原单。
+
+<img src="gallery/v385-chat-character.png" width="188" alt="拖入选中的回答后，桌面角色脚边出现松开预览提示">
+<img src="gallery/v385-chat-receipt.png" width="420" alt="收进 Muse 原单的确认窗，显示完整的三个问题和收下并完成按钮">
+
+如果聊天里只能复制，复制后移到角色身上，点「收 Muse 回复」即可打开同一扇确认窗。图中使用示例任务，纸片和角色取自安装包的页面，确认窗取自 macOS 原生控件的离屏渲染。
 
 ## 让桌面角色接单和交稿
 
