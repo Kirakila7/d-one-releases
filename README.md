@@ -2,9 +2,9 @@
 
 ## D-one MAX · AI 任务便签公开预览
 
-D-one MAX 是一张 macOS 置顶任务便签。在 Mac 菜单栏选正在工作的 AI，写下任务。收到结果时，点「新完成」读回答、取文件。平时用 Muse、Dots 或 Grok Bot 聊天，也能直接点菜单里的名字。写好任务后点「复制并打开」，在自己的对话里粘贴并发送。得到回答，再从「待收回复」收回同一张便签。桌面角色可随任务切换。
+D-one MAX 是一张 macOS 置顶任务便签。在 Mac 菜单栏点一个已连接的 AI，写下任务。它交回结果时，点「新完成」读回答或取文件。平时用 Muse、Dots 或 Grok Bot 聊天，也可以点菜单里的名字派单。要把聊天回答收回原单，在支持 Mac「服务」的应用里选中回答，点「收为 D-one 回复」。只有复制按钮时，复制后点菜单栏的「收剪贴板回复…」。确认窗会显示原文和便签名。
 
-[下载 v3.8.1 Universal DMG](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.1/D-one-Agent-v3.8.1-Universal.dmg) · [本版及 SHA-256 校验文件](https://github.com/Kirakila7/d-one-releases/releases/tag/max-v3.8.1) · [一页入门图解](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.1/D-one-MAX-3.8.1-quick-start-zh.pdf) · [操作画廊](max/) · [以往 15 个预览版本](https://github.com/Kirakila7/d-one-releases/releases/tag/max-v3.6.10)
+[下载 v3.8.2 Universal DMG](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.2/D-one-Agent-v3.8.2-Universal.dmg) · [本版及 SHA-256 校验文件](https://github.com/Kirakila7/d-one-releases/releases/tag/max-v3.8.2) · [一页入门图解](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.2/D-one-MAX-3.8.2-quick-start-zh.pdf) · [操作画廊](max/) · [以往 15 个预览版本](https://github.com/Kirakila7/d-one-releases/releases/tag/max-v3.6.10)
 
 适用于 macOS 14 及以上版本，兼容 Apple 芯片和 Intel。本批为本地签名的公开测试版，尚未经过 Apple 公证。
 
@@ -109,9 +109,9 @@ D-one 是一款极简、始终置顶的 macOS 桌面优先级便签。把事项�
 
 ### D-one MAX for Mac
 
-D-one MAX is an always-on-top task note for macOS. Choose a connected assistant in the menu bar, assign a task, and open its result when it arrives. If you use Muse, Dots, or Grok Bot in a personal chat, choose its name and click Copy and Open. Paste the task into your conversation and send it. Bring the reply back to the original note from the menu bar.
+D-one MAX is an always-on-top task note for macOS. Pick a connected assistant in the menu bar and give it a task. Open its result when it arrives. If you use Muse, Dots or Grok Bot in a personal chat, you can also send it a note. To save the answer, select its text in an app that supports macOS Services, or copy it and use the D-one menu. Check the note and the full reply, then confirm.
 
-The v3.8.1 preview runs on Apple silicon and Intel Macs with macOS 14 or later. [Download the MAX preview](https://github.com/Kirakila7/d-one-releases/releases/tag/max-v3.8.1) · [See the workflow in screenshots](max/)
+The v3.8.2 preview runs on Apple silicon and Intel Macs with macOS 14 or later. [Download the MAX preview](https://github.com/Kirakila7/d-one-releases/releases/tag/max-v3.8.2) · [See the workflow in screenshots](max/)
 
 ### D-one 2nd Edition
 

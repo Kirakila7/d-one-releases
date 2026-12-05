@@ -1,10 +1,18 @@
-# D-one Agent v3.8.1
+# D-one Agent v3.8.2
 
-[下载 v3.8.1 本地签名 Universal DMG](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.1/D-one-Agent-v3.8.1-Universal.dmg) · [一页图解 · 从菜单栏派给 Muse 或 Dots](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.1/D-one-MAX-3.8.1-quick-start-zh.pdf)
+[下载 v3.8.2 本地签名 Universal DMG](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.2/D-one-Agent-v3.8.2-Universal.dmg) · [一页图解 · 派给 Muse，把聊天回答收回原单](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.2/D-one-MAX-3.8.2-quick-start-zh.pdf)
+
+## 在聊天里收下回答
+
+选中回答，在支持 macOS「服务」的应用里选「收为 D-one 回复」。也可以先复制回答，再从 Mac 菜单栏点「收剪贴板回复…」。下面是新版原生确认窗的控件渲染，文字为采访示例。
+
+![原生确认窗显示 Muse 的采访便签和三个问题，底部可取消或收下并完成](gallery/v382-receive.png)
+
+只有一张待收便签时，确认窗直接显示名字。有多张时，选中原单后才能收下。假如便签在确认期间被改派或重新命名，原文会留在确认窗里，等你重新选择。收下后，从「最近完成」可以再取这份回答。
 
 ## 从菜单栏直接派给聊天里的 AI
 
-点「用聊天派单」里的 Muse，写一句任务，按「复制并打开」。在 Muse 里把任务粘进选定的对话并发送。Dots 打开 ChatGPT 的 Dots 页面，Grok Bot 打开本机应用。手工回复从同一菜单的「待收回复」收下，换行和缩进会一起保存。
+点「用聊天派单」里的 Muse，写一句任务，按「复制并打开」。在 Muse 里把任务粘进选定的对话并发送。Dots 打开 ChatGPT 的 Dots 页面，Grok Bot 打开本机应用。要自己编辑回答，从同一菜单的「待收回复」点原单即可，换行和缩进会一起保存。
 
 ![菜单栏中可以直接选择 Muse、Dots 和 Grok Bot](gallery/v381-chat-menu.png)
 
