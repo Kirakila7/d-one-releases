@@ -2,11 +2,11 @@
 
 ## D-one MAX · AI 任务便签公开预览
 
-D-one MAX 是一张 macOS 置顶 AI 任务便签。选中文档里的要求，拖给桌面角色，就能确认派单。Mac 菜单栏显示工作中和已连接的 AI。多人同时交稿时，在「新完成」按交稿人和回答开头挑一份，点「下一份」接着读。平时用 Muse、Dots 或 Grok Bot 的个人聊天，也可以复制派单，把回答拖回原便签。
+D-one MAX 是一张 macOS 置顶 AI 任务便签。从菜单栏点已连接的 Dots，写下任务，按回车。顶栏会从「Dots 在线」变成「Dots 工作中」，交稿时显示「新1」。点「新完成」就能取走答案。你也可以把任务拖给桌面角色，或在个人 Muse、Dots、Grok Bot 聊天里发送，再把回答拖回原便签。
 
 ![D-one MAX 内置四位桌面角色](max/gallery/v384-characters.png)
 
-[下载 v3.8.8 Universal DMG](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.8/D-one-Agent-v3.8.8-Universal.dmg) · [本版及 SHA-256 校验文件](https://github.com/Kirakila7/d-one-releases/releases/tag/max-v3.8.8) · [一页入门图解](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.8/D-one-MAX-3.8.8-quick-start-zh.pdf) · [操作画廊](max/) · [以往 15 个预览版本](https://github.com/Kirakila7/d-one-releases/releases/tag/max-v3.6.10)
+[下载 v3.8.9 Universal DMG](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.9/D-one-Agent-v3.8.9-Universal.dmg) · [本版及 SHA-256 校验文件](https://github.com/Kirakila7/d-one-releases/releases/tag/max-v3.8.9) · [一页入门图解](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.9/D-one-MAX-3.8.9-quick-start-zh.pdf) · [操作画廊](max/) · [以往 15 个预览版本](https://github.com/Kirakila7/d-one-releases/releases/tag/max-v3.6.10)
 
 适用于 macOS 14 及以上版本，兼容 Apple 芯片和 Intel。本批为本地签名的公开测试版，尚未经过 Apple 公证。
 
@@ -111,9 +111,9 @@ D-one 是一款极简、始终置顶的 macOS 桌面优先级便签。把事项�
 
 ### D-one MAX for Mac
 
-D-one MAX is an always-on-top AI task note for macOS. Drag a selected brief to your desktop companion to dispatch it. The menu bar shows working and connected assistants. When several replies arrive, choose one by sender and opening line, then read the next in place. You can also send a brief to a personal Muse, Dots or Grok Bot chat and drag the answer back to the original note.
+D-one MAX is an always-on-top AI task note for macOS. Choose a connected assistant in the menu bar and type a brief. The menu bar shows when the assistant takes the order and when its answer is ready. Local assistants appear by the names they used to claim their notes. You can also drag a brief to your desktop companion or use a personal Muse, Dots or Grok Bot chat.
 
-The v3.8.8 preview runs on Apple silicon and Intel Macs with macOS 14 or later. [Download the MAX preview](https://github.com/Kirakila7/d-one-releases/releases/tag/max-v3.8.8) · [See the workflow in screenshots](max/)
+The v3.8.9 preview runs on Apple silicon and Intel Macs with macOS 14 or later. [Download the MAX preview](https://github.com/Kirakila7/d-one-releases/releases/tag/max-v3.8.9) · [See the workflow in screenshots](max/)
 
 ### D-one 2nd Edition
 

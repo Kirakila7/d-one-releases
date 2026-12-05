@@ -1,6 +1,18 @@
-# D-one Agent v3.8.8
+# D-one Agent v3.8.9
 
-[下载 v3.8.8 本地签名 Universal DMG](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.8/D-one-Agent-v3.8.8-Universal.dmg) · [一页图解 · 一次收完 Dots 和 Muse 的回答](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.8/D-one-MAX-3.8.8-quick-start-zh.pdf)
+[下载 v3.8.9 本地签名 Universal DMG](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.9/D-one-Agent-v3.8.9-Universal.dmg) · [一页图解 · 从菜单栏派一单给 Dots](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.9/D-one-MAX-3.8.9-quick-start-zh.pdf)
+
+## 从菜单栏派一单给 Dots
+
+在「派给 AI」点已连接的 Dots。输入「为这场游戏采访写一个开场问题」，按回车。顶栏的三个状态取自这张安装版示例单，图标与文字绘在浅色底上。
+
+<p><img src="gallery/v389-online.png" width="98" alt="Dots 在线">　<img src="gallery/v389-working.png" width="111" alt="Dots 工作中">　<img src="gallery/v389-delivered.png" width="132" alt="新1，Dots 在线"></p>
+
+看到「新1」，点开菜单，在「新完成」选刚才的采访题。点「复制结果」就能把那句话放进采访稿。
+
+<p><img src="gallery/v389-menu-reply.png" width="306" alt="从安装版菜单打开这张单的 Dots 回复"></p>
+
+在个人聊天使用 Dots 时，选名字旁写着「个人聊天」的入口，点「复制并打开」，发送后把回答拖回原便签。通过本机接口接单的助手会按自己的名字出现在「本机接单」。例如小格和 Yuri 都在做「游戏采访」，点 Yuri 就打开她手上的那张。若本机助手也叫 Dots，回稿会署名「本机 Dots」。
 
 ## 两张都叫「游戏采访」，先读哪一张
 
