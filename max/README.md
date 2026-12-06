@@ -1,6 +1,14 @@
-# D-one Agent v3.8.10
+# D-one Agent v3.8.11
 
-[下载 v3.8.10 本地签名 Universal DMG](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.10/D-one-Agent-v3.8.10-Universal.dmg) · [一页图解 · 把 Muse 和 Dots 的回答收回原单](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.10/D-one-MAX-3.8.10-quick-start-zh.pdf)
+[下载 v3.8.11 本地签名 Universal DMG](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.11/D-one-Agent-v3.8.11-Universal.dmg) · [一页图解 · 把 Muse 和 Dots 的回答收回原单](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.10/D-one-MAX-3.8.10-quick-start-zh.pdf)
+
+## 四位 AI 娘回到桌面
+
+克劳德的橘色花饰、哈基米的星饰猫耳、白龙娘的蓝尖龙角、大肥鱼的鲸尾，都依 ZipZipPipe 的角色设定改绘。白龙娘选用幼体三视图，Q 版比例参考冬冰和「这个刀子真甜」。下图取自 Mac 桌宠窗口，名字旁是派单时的同款头像。
+
+![克劳德、哈基米、白龙娘和大肥鱼的桌宠与头像](gallery/v3811-characters.png)
+
+[看四位角色待机、工作和交稿](gallery/v3811-states.png) · [作品出处与许可](CHARACTER-CREDITS.txt)
 
 ## 在个人聊天派单，从菜单栏收回答
 
@@ -50,7 +58,7 @@ Dots 也走同样的收件流程。在菜单点「Dots · 游戏采访」，确�
 
 采访要求已经写在文档里了。选中那几段，拖到空闲的桌面角色身上，看到「松开，派给 Muse」再松手。也可以在支持 macOS「服务」的应用里点「用 D-one 派单」。
 
-<img src="gallery/v387-character-order.png" width="220" alt="选中的任务文字拖到桌面角色身上，提示松开派给 Muse">
+<img src="gallery/v3811-character-order.png" width="220" alt="选中的任务文字拖到桌面角色身上，提示松开派给 Muse">
 
 派单窗会带上全文。看一眼收件人，想加要求可以按 Shift + 回车换行。已连接的 AI 按回车就能派出。个人 Muse 聊天点「复制并打开」，在对话里粘贴发送。长任务可以在编辑框内滚动；正在写草稿时又递来一张，下一张会在当前这张处理完后打开。
 
@@ -74,11 +82,11 @@ Dots 也走同样的收件流程。在菜单点「Dots · 游戏采访」，确�
 
 第一次打开 D-one，桌上是一张空纸。点「＋ 派第一单」可以自己选收件人。习惯用个人聊天时，也可以点 Mac 菜单栏 D-one → Muse，写「给我三个采访开场问题」，点「复制并打开」，到聊天里粘贴发送。
 
-<img src="gallery/v385-first-order.png" width="308" alt="第一次打开的空便签，中间是派第一单按钮">
+<img src="gallery/v3811-first-order.png" width="308" alt="第一次打开的空便签，中间是派第一单按钮">
 
 收到回答，选中文字拖到桌面角色，看到「松开，预览聊天回复」再松手。只有一张待收的便签时，确认窗会带上任务名。核对后点「收下并完成」。同时有几张时，也可以直接把回答拖到对应的原单。
 
-<img src="gallery/v385-chat-character.png" width="188" alt="拖入选中的回答后，桌面角色脚边出现松开预览提示">
+<img src="gallery/v3811-chat-character.png" width="188" alt="拖入选中的回答后，桌面角色脚边出现松开预览提示">
 <img src="gallery/v385-chat-receipt.png" width="420" alt="收进 Muse 原单的确认窗，显示完整的三个问题和收下并完成按钮">
 
 如果聊天里只能复制，复制后移到角色身上，点「收 Muse 回复」即可打开同一扇确认窗。图中使用示例任务，纸片和角色取自安装包的页面，确认窗取自 macOS 原生控件的离屏渲染。
@@ -87,13 +95,11 @@ Dots 也走同样的收件流程。在菜单点「Dots · 游戏采访」，确�
 
 点 Mac 菜单栏 D-one →「桌面角色」，鼠标移到她身上，点「＋ 派一单」。派单窗会靠着角色打开，已经选好收件人。交稿后，直接点她脚边的「1 份新结果 ›」。有多份新结果时，先打开最新一份，其他回答留着等你读。
 
-![发行版内置四位 Q 版角色的待机姿势，依次是克劳德、哈基米、白龙娘和大肥鱼](gallery/v384-characters.png)
-
 下图是安装包界面用一张示例便签渲染的交稿画面。任务原本写给 Gemini，由 Dots 接手。选择「跟随任务」时，白龙娘会随实际接单者出现；这时再点「＋ 派一单」，收件人也是 Dots。
 
-<img src="gallery/v384-character-delivery.png" width="260" alt="白龙娘举起交稿信封，脚边可派一单或打开一份新结果">
+<img src="gallery/v3811-character-delivery.png" width="260" alt="白龙娘举起交稿信封，脚边可派一单或打开一份新结果">
 
-四位角色各有待机、工作、交稿三个姿势。装了个人动作包会优先使用个人形象。右键角色选「形象 → 内置 Q 版」即可使用上图的画风，也可以调大小或固定人物。
+右键角色可调大小或固定人物。在「形象」里可以选「四位 AI 娘 · Q 版」或「优先用个人动作」。
 
 ## 在菜单栏点名字派单
 

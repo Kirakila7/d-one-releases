@@ -1,0 +1,29 @@
+D-one MAX · 四位 AI 娘
+
+本包收录 D-one 的 Q 版同人改绘。四位的服装和轮廓依据 ZipZipPipe 的 AI 娘设计，头像、待机、工作与交稿图为本版重新绘制。仅供非商业使用，请保留角色署名。
+
+克劳德（Claude）  橘白礼服、放射花饰与手里的书
+ZipZipPipe  https://www.bilibili.com/opus/1239937623660691478
+立绘图录  https://xn--pssy23gqgbz2d718b.com/works/claude202610030001.html
+
+哈基米（Gemini）  紫蓝渐变长发、猫耳、四芒星饰与金红异瞳
+ZipZipPipe《AI娘化》  https://www.pixiv.net/artworks/148186519
+立绘图录  https://xn--pssy23gqgbz2d718b.com/works/gemini202610170002.html
+
+白龙娘（ChatGPT）  采用幼体三视图中的蓝尖龙角、白色洋装、冰蓝龙尾
+ZipZipPipe《龙娘三视图》  https://www.bilibili.com/opus/1238613841710940181
+三视图图录  https://xn--pssy23gqgbz2d718b.com/works/gpt202610170003.html
+
+大肥鱼（DeepSeek）  蓝发鳍耳、鲸纹白围裙、分叉鲸尾
+原型「溟月」为上善无形创作。DeepSeek 女仆鲸鱼娘设计为 ZipZipPipe 在该原型上的二创。
+ZipZipPipe  https://www.bilibili.com/opus/1207046545083465747
+本包大肥鱼的派单头像、桌宠及交稿图由 D-one 重新绘制，依原设以 CC BY-NC-SA 4.0 同协议共享。
+作者声明  https://www.bilibili.com/opus/1247156596114456581
+许可全文  https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+Q 版比例与表情参考
+冬冰《新室友DeepSeek报到！五个AI住一起会发生什么》  https://www.bilibili.com/video/BV1eMeS6SETU/
+这个刀子真甜《GPT小龙娘开始融入DeepSeek大家庭了（误）》  https://www.bilibili.com/video/BV1EvKK6NEoi/
+小龙娘 Q 版三视图  https://xn--pssy23gqgbz2d718b.com/works/gpt202610310001.html
+
+ZipZipPipe  https://space.bilibili.com/4168597

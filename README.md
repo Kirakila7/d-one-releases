@@ -4,9 +4,11 @@
 
 D-one MAX 是一张 macOS 置顶 AI 任务便签。在菜单栏选 Muse、Dots 或 Grok Bot，把任务发到自己的聊天。复制回答后，点原单并按回车即可收好。同名便签会列出各自的要求。已接入的 AI 能自动认领和交稿，菜单栏会显示谁在线、谁正在工作。也可以把任务拖给桌面上的 AI 娘。
 
-![D-one MAX 内置四位桌面角色](max/gallery/v384-characters.png)
+![克劳德、哈基米、白龙娘和大肥鱼在 macOS 桌面的实际形象](max/gallery/v3811-characters.png)
 
-[下载 v3.8.10 Universal DMG](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.10/D-one-Agent-v3.8.10-Universal.dmg) · [本版及 SHA-256 校验文件](https://github.com/Kirakila7/d-one-releases/releases/tag/max-v3.8.10) · [一页入门图解](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.10/D-one-MAX-3.8.10-quick-start-zh.pdf) · [操作画廊](max/) · [以往 15 个预览版本](https://github.com/Kirakila7/d-one-releases/releases/tag/max-v3.6.10)
+四位桌宠依 ZipZipPipe 的 AI 娘设定改绘，Q 版比例参考冬冰和「这个刀子真甜」。鲸鱼娘原型「溟月」来自上善无形。[待机、工作和交稿图](max/gallery/v3811-states.png) · [角色署名与许可](max/CHARACTER-CREDITS.txt)
+
+[下载 v3.8.11 Universal DMG](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.11/D-one-Agent-v3.8.11-Universal.dmg) · [本版及 SHA-256 校验文件](https://github.com/Kirakila7/d-one-releases/releases/tag/max-v3.8.11) · [一页入门图解](https://github.com/Kirakila7/d-one-releases/releases/download/max-v3.8.10/D-one-MAX-3.8.10-quick-start-zh.pdf) · [操作画廊](max/) · [以往 15 个预览版本](https://github.com/Kirakila7/d-one-releases/releases/tag/max-v3.6.10)
 
 适用于 macOS 14 及以上版本，兼容 Apple 芯片和 Intel。本批为本地签名的公开测试版，尚未经过 Apple 公证。
 
@@ -113,7 +115,7 @@ D-one 是一款极简、始终置顶的 macOS 桌面优先级便签。把事项�
 
 D-one MAX is an always-on-top AI task note for macOS. Send a brief to your personal Muse, Dots or Grok Bot chat, copy its answer, then choose the original order in the menu bar and press Return. Matching titles show details from each brief. Connected assistants can claim orders and deliver results automatically. Their status appears in the Mac menu bar, and the desktop companion also accepts tasks.
 
-The v3.8.10 preview runs on Apple silicon and Intel Macs with macOS 14 or later. [Download the MAX preview](https://github.com/Kirakila7/d-one-releases/releases/tag/max-v3.8.10) · [See the workflow in screenshots](max/)
+The v3.8.11 preview runs on Apple silicon and Intel Macs with macOS 14 or later. [Download the MAX preview](https://github.com/Kirakila7/d-one-releases/releases/tag/max-v3.8.11) · [See the workflow in screenshots](max/)
 
 ### D-one 2nd Edition
 
